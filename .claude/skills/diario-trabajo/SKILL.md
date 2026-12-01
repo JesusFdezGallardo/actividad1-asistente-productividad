@@ -74,6 +74,12 @@ todos los JSON temporales en el scratchpad de la sesión, nunca en el repo.
    - "**Daily — <desde> a <hasta>**" (o "**Daily — <día de la semana> <desde>**" si es un solo
      día) y el `guion` como viñetas: cada rama de GitHub es una tarea con sus commits. Puedes pulir
      la redacción, pero no añadas ni quites hechos ni juntes ramas.
+   - **Hoy:** lanza el subagente `radar-dev` (herramienta Agent, `subagent_type: radar-dev`) pidiéndole
+     el radar de hoy, y resume su "Plan para hoy" en 2–3 viñetas bajo "**Hoy**", después del guion.
+     Si el radar trae algo en 🔥 Producción o tareas de Rally bloqueadas, añade un bloque
+     "**Bloqueos / riesgos**" con una viñeta por punto. No escribas nada del radar en
+     Notion: el diario solo guarda lo que ya se hizo. Si el subagente falla, sigue sin esta parte y
+     avísalo.
    - Una línea con "N filas nuevas en Notion (M ya estaban)" y el enlace a la base.
    - Los avisos: Rally en mock, fuentes caídas, Notion sin guardar.
    - Si no hubo actividad: "No encontré actividad entre <desde> y <hasta>" y no crees filas.

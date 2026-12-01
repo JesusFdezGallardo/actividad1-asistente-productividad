@@ -17,6 +17,20 @@ hace cada día de trabajo.
 - **Daily:** skill `diario-trabajo` (`.claude/skills/diario-trabajo/SKILL.md`): recoger la
   actividad del día (Gmail, GitHub, Rally), guardarla en Notion y preparar el guion de la daily,
   y apuntar notas manuales.
+- **Tareas de Rally:** skill `rally-tareas-pendientes`: tareas pendientes priorizadas por fecha tope.
+- **Radar del día:** subagente `radar-dev` (`.claude/agents/radar-dev.md`). Delega en él cuando el
+  usuario pregunte "¿qué tengo hoy?", "por dónde empiezo" o "¿hay algo roto?". Cruza GitHub, Gmail,
+  Slack y Rally en solo lectura y devuelve una lista priorizada. La skill `diario-trabajo` también lo
+  usa para la parte "Hoy" de la daily.
+
+## Junto con devcrew
+
+DevMate cubre el día a día (correo, Slack, daily, prioridades) y el plugin
+[devcrew](https://github.com/JesusFdezGallardo/devcrew) cubre la calidad del código (seguridad,
+producción y validación antes de subir). `radar-dev` recomienda las piezas de devcrew por su nombre
+(`devcrew:production-investigator`, `devcrew:security-reviewer`, `devcrew:ship`,
+`devcrew:mcp-check`). Si el usuario las pide y el plugin está instalado, úsalas; si no está, díselo
+en una línea.
 
 ## Reglas
 

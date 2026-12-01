@@ -1,0 +1,49 @@
+{
+  "_comentario": "Datos FICTICIOS que imitan la API de Rally (WSAPI v2.0, tipo Task) filtrando State = Completed. Fechas pensadas para hoy = 2026-10-05 (día objetivo: viernes 2026-10-02).",
+  "CurrentUser": { "_refObjectName": "Jesús F." },
+  "QueryResult": {
+    "TotalResultCount": 5,
+    "Results": [
+      {
+        "FormattedID": "TA1010",
+        "Name": "Configurar pipeline de CI para la rama release",
+        "State": "Completed",
+        "LastUpdateDate": "2026-10-02T09:45:00.000Z",
+        "Owner": { "_refObjectName": "Jesús F." },
+        "WorkProduct": { "FormattedID": "US2130", "_refObjectName": "Mantenimiento técnico" }
+      },
+      {
+        "FormattedID": "TA1012",
+        "Name": "Revisar alertas de Sonar en ms-pagos",
+        "State": "Completed",
+        "LastUpdateDate": "2026-10-02T06:30:00.000Z",
+        "Owner": { "_refObjectName": "Jesús F." },
+        "WorkProduct": { "FormattedID": "US2130", "_refObjectName": "Mantenimiento técnico" }
+      },
+      {
+        "FormattedID": "TA1013",
+        "Name": "Documentar variables de entorno",
+        "State": "Completed",
+        "LastUpdateDate": "2026-10-01T14:00:00.000Z",
+        "Owner": { "_refObjectName": "Jesús F." },
+        "WorkProduct": { "FormattedID": "US2130", "_refObjectName": "Mantenimiento técnico" }
+      },
+      {
+        "FormattedID": "TA1014",
+        "Name": "Diseñar pantalla de alertas",
+        "State": "Completed",
+        "LastUpdateDate": "2026-10-02T10:00:00.000Z",
+        "Owner": { "_refObjectName": "Ana R." },
+        "WorkProduct": { "FormattedID": "US2125", "_refObjectName": "Alertas de gasto" }
+      },
+      {
+        "FormattedID": "TA1001",
+        "Name": "Corregir validación del IBAN en el formulario de alta",
+        "State": "In-Progress",
+        "LastUpdateDate": "2026-10-02T14:20:00.000Z",
+        "Owner": { "_refObjectName": "Jesús F." },
+        "WorkProduct": { "FormattedID": "US2101", "_refObjectName": "Alta de clientes online" }
+      }
+    ]
+  }
+}
